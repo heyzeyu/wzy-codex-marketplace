@@ -1,0 +1,104 @@
+{
+  "name": "wzy-codex-marketplace",
+  "interface": {
+    "displayName": "WZY Codex Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "codex-vaultwarden-bridge",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyzeyu/codex-vaultwarden-bridge.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "seekwing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyzeyu/seekwing.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "feishu-codex-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heyzeyu/feishu-workspace-mcp.git",
+        "path": "./plugins/feishu-codex-bridge",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dingtalk-codex-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heyzeyu/dingtalk-workspace-mcp.git",
+        "path": "./plugins/dingtalk-codex-bridge",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "yuque-codex-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heyzeyu/yuque-workspace-mcp.git",
+        "path": "./plugins/yuque-codex-bridge",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aliyun-codex-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heyzeyu/aliyun-codex-bridge.git",
+        "path": "./plugins/aliyun-codex-bridge",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "tencentcloud-codex-bridge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heyzeyu/tencentcloud-codex-bridge.git",
+        "path": "./plugins/tencentcloud-codex-bridge",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
