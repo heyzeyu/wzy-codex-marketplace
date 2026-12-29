@@ -43,8 +43,10 @@ All seven entries follow the `main` branches of their source repositories. Vault
 
 | Plugin | Plugin version | Run locally | Use MCP for |
 | --- | --- | --- | --- |
-| Vaultwarden Bridge | [0.3.4](https://github.com/heyzeyu/codex-vaultwarden-bridge/tree/f12b3eeac2df351b559a37a8003a742b48a53d2a) | `bw --version`, `bw --help` and command help | Selected profile, sync, protected item summaries, SSH and deployment |
+| Vaultwarden Bridge | [0.3.5](https://github.com/heyzeyu/codex-vaultwarden-bridge/tree/fcdfa3c0d229c5f3866eccc3d52f65a77ebe272b) | `bw --version`, `bw --help` and command help | Selected profile, sync, protected item summaries, SSH and deployment |
 | SeekWing | [0.6.1](https://github.com/heyzeyu/seekwing/tree/9a7a86aa16240b44cc41a155d1ffae23989ee90f) | Packaged CLI help, version and standalone `doctor` | Host diagnostics, model selection, task history, approvals, follow-ups and cancellation |
+
+Vaultwarden Bridge was checked with Bitwarden CLI `2026.11.2`. Installing that CLI through npm requires Node.js 22+ and npm 10+.
 
 Feishu, DingTalk and Yuque load their plugin subdirectories from the `main`
 branches of their respective repositories. Each connects on first use.
