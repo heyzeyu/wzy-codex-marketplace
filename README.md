@@ -54,21 +54,25 @@ MCP registrations.
 
 ## Workspace plugins
 
-The versions below identify the builds checked on 2026-12-22. The marketplace
-follows each repository's `main` branch for future updates.
+These are the most recently verified builds. The marketplace follows each
+source repository's `main` branch for updates.
 
 | Plugin | Checked version | Official CLI | Official skills | Plugin-specific skills |
 | --- | --- | --- | ---: | ---: |
-| Feishu | [0.3.0](https://github.com/heyzeyu/feishu-workspace-mcp/tree/2f07c850cd9cfc559b402a81858ac7e520bca4fb/plugins/feishu-codex-bridge) | `lark-cli 1.0.101` | 25 | 1 |
-| DingTalk | [0.6.0](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/7d00d27ee5ea193c6dd9bbe809c987fef140697a/plugins/dingtalk-codex-bridge) | `dws 1.0.70` | 16 | 2 |
+| Feishu | [0.3.1](https://github.com/heyzeyu/feishu-workspace-mcp/tree/f8b3d5ed82208dbad5ea3b630d57b2dd5205976e/plugins/feishu-codex-bridge) | `lark-cli 1.0.102` | 25 | 1 |
+| DingTalk | [0.6.1](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/6eb91aeefb1b8973db262831c85757f6c6afe523/plugins/dingtalk-codex-bridge) | `dws 1.0.74` | 16 | 2 |
 | Yuque | [0.2.0](https://github.com/heyzeyu/yuque-workspace-mcp/tree/fde90ee973dd66483ecffc78a019b376c527c65d/plugins/yuque-codex-bridge) | `yuque-open-cli 1.1.0` | 6 | 1 |
 
 Each plugin includes the skills and manages its own CLI. Routine queries use
 the official CLI directly. Writes and specialized operations use MCP.
 
+## Alibaba Cloud Workbench
+
+[Version 0.5.1](https://github.com/heyzeyu/aliyun-codex-bridge/tree/675a65518d0ee97ad9076f219a6433abbfab397e/plugins/aliyun-codex-bridge) requires `aliyun 3.7.5` and includes an updated catalog of 28,210 OpenAPI entries. The bridge uses the installed Alibaba Cloud CLI and its existing OAuth profiles.
+
 ## Tencent Cloud Workbench
 
-[Version 0.1.1](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/d2d636e86c78501555954587839cdab75fd2290f/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.226.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
+[Version 0.1.2](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/b04070f62b6840749eb223cedc6957a636435f87/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.231.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
 
 Reuse a local TCCLI profile or run `tccli auth login --profile default` in your terminal. If TCCLI is missing, run `node scripts/setup.mjs --install` from the installed plugin directory. See the [plugin instructions](https://github.com/heyzeyu/tencentcloud-codex-bridge) for setup details.
 
