@@ -62,7 +62,7 @@ source repository's `main` branch for updates.
 | Plugin | Checked version | Official CLI | Official skills | Plugin-specific skills |
 | --- | --- | --- | ---: | ---: |
 | Feishu | [0.3.1](https://github.com/heyzeyu/feishu-workspace-mcp/tree/f8b3d5ed82208dbad5ea3b630d57b2dd5205976e/plugins/feishu-codex-bridge) | `lark-cli 1.0.102` | 25 | 1 |
-| DingTalk | [0.6.1](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/6eb91aeefb1b8973db262831c85757f6c6afe523/plugins/dingtalk-codex-bridge) | `dws 1.0.74` | 16 | 2 |
+| DingTalk | [0.6.2](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/2d52dedda72c71519269f9e1b9cf0675a2549e37/plugins/dingtalk-codex-bridge) | `dws 1.0.74` | 16 | 2 |
 | Yuque | [0.2.0](https://github.com/heyzeyu/yuque-workspace-mcp/tree/fde90ee973dd66483ecffc78a019b376c527c65d/plugins/yuque-codex-bridge) | `yuque-open-cli 1.1.0` | 6 | 1 |
 
 Each plugin includes the skills and manages its own CLI. Routine queries use
