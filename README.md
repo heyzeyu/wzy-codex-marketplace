@@ -70,11 +70,11 @@ the official CLI directly. Writes and specialized operations use MCP.
 
 ## Alibaba Cloud Workbench
 
-[Version 0.5.1](https://github.com/heyzeyu/aliyun-codex-bridge/tree/675a65518d0ee97ad9076f219a6433abbfab397e/plugins/aliyun-codex-bridge) requires `aliyun 3.7.5` and includes an updated catalog of 28,210 OpenAPI entries. The bridge uses the installed Alibaba Cloud CLI and its existing OAuth profiles.
+[Version 0.5.2](https://github.com/heyzeyu/aliyun-codex-bridge/tree/1d14b54be1a58f22321469fe86f3b24136bc1bc6/plugins/aliyun-codex-bridge) requires `aliyun 3.7.6` and includes an updated catalog of 28,229 OpenAPI entries. The bridge uses the installed Alibaba Cloud CLI and its existing OAuth profiles.
 
 ## Tencent Cloud Workbench
 
-[Version 0.1.2](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/b04070f62b6840749eb223cedc6957a636435f87/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.231.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
+[Version 0.1.3](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/573eeb256fc583dfb9bd2be795d54d16d8a176ad/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.232.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
 
 Reuse a local TCCLI profile or run `tccli auth login --profile default` in your terminal. If TCCLI is missing, run `node scripts/setup.mjs --install` from the installed plugin directory. See the [plugin instructions](https://github.com/heyzeyu/tencentcloud-codex-bridge) for setup details.
 
