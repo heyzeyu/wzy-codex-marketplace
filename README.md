@@ -74,7 +74,7 @@ the official CLI directly. Writes and specialized operations use MCP.
 
 ## Tencent Cloud Workbench
 
-[Version 0.1.4](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/8bc353d1e341737fb3ee2569c1dea274dc15e0ee/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.232.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
+[Version 0.1.5](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/40a41f039f9091afeac8cf4f40075a8e9f505d5c/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.233.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
 
 Reuse a local TCCLI profile or run `tccli auth login --profile default` in your terminal. If TCCLI is missing, run `node scripts/setup.mjs --install` from the installed plugin directory. See the [plugin instructions](https://github.com/heyzeyu/tencentcloud-codex-bridge) for setup details.
 
