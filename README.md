@@ -44,7 +44,7 @@ All seven entries follow the `main` branches of their source repositories. Vault
 | Plugin | Plugin version | Run locally | Use MCP for |
 | --- | --- | --- | --- |
 | Vaultwarden Bridge | [0.3.5](https://github.com/heyzeyu/codex-vaultwarden-bridge/tree/fcdfa3c0d229c5f3866eccc3d52f65a77ebe272b) | `bw --version`, `bw --help` and command help | Selected profile, sync, protected item summaries, SSH and deployment |
-| SeekWing | [0.6.2](https://github.com/heyzeyu/seekwing/tree/b9567b04b0caacd9705471b57b39addce1abb772) | Packaged CLI help, version and standalone `doctor` | Host diagnostics, model selection, task history, approvals, follow-ups and cancellation |
+| SeekWing | [0.6.3](https://github.com/heyzeyu/seekwing/tree/d746217ade6c5d39bce9fe9b55e513957dd498ad) | Packaged CLI help, version and standalone `doctor` | Host diagnostics, model selection, task history, approvals, follow-ups and cancellation |
 
 Vaultwarden Bridge was checked with Bitwarden CLI `2026.11.2`. Installing that CLI through npm requires Node.js 22+ and npm 10+.
 
@@ -61,20 +61,20 @@ source repository's `main` branch for updates.
 
 | Plugin | Checked version | Official CLI | Official skills | Plugin-specific skills |
 | --- | --- | --- | ---: | ---: |
-| Feishu | [0.3.2](https://github.com/heyzeyu/feishu-workspace-mcp/tree/31ebc186c750f0d20a5a6df5f64518cd63805e34/plugins/feishu-codex-bridge) | `lark-cli 1.0.102` | 25 | 1 |
-| DingTalk | [0.6.3](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/5c1720b00ef2ec03dd2a7afa1bf7bca36e538ee7/plugins/dingtalk-codex-bridge) | `dws 1.0.74` | 16 | 2 |
-| Yuque | [0.2.1](https://github.com/heyzeyu/yuque-workspace-mcp/tree/0a32b96eb5ad3bc020039b33fcfafd41bb1cb728/plugins/yuque-codex-bridge) | `yuque-open-cli 1.1.0` | 6 | 1 |
+| Feishu | [0.3.3](https://github.com/heyzeyu/feishu-workspace-mcp/tree/adc60861e752fda495a224c99171aa8753c103a2/plugins/feishu-codex-bridge) | `lark-cli 1.0.102` | 25 | 1 |
+| DingTalk | [0.6.4](https://github.com/heyzeyu/dingtalk-workspace-mcp/tree/191091f99f297e243e42f2d063e9bc7ea70b9cf7/plugins/dingtalk-codex-bridge) | `dws 1.0.74` | 16 | 2 |
+| Yuque | [0.2.2](https://github.com/heyzeyu/yuque-workspace-mcp/tree/00fd6018454bc4d228d697010f61c56144e4912f/plugins/yuque-codex-bridge) | `yuque-open-cli 1.1.0` | 6 | 1 |
 
 Each plugin includes the skills and manages its own CLI. Routine queries use
 the official CLI directly. Writes and specialized operations use MCP.
 
 ## Alibaba Cloud Workbench
 
-[Version 0.5.3](https://github.com/heyzeyu/aliyun-codex-bridge/tree/9fa565b6dcf3a11d8ce05728a956e79346f24177/plugins/aliyun-codex-bridge) requires `aliyun 3.7.6` and includes an updated catalog of 28,229 OpenAPI entries. The bridge uses the installed Alibaba Cloud CLI and its existing OAuth profiles.
+[Version 0.5.4](https://github.com/heyzeyu/aliyun-codex-bridge/tree/d48e142b400c3bd6b12182753e725828a81ed12d/plugins/aliyun-codex-bridge) requires `aliyun 3.7.6` and includes an updated catalog of 28,229 OpenAPI entries. The bridge uses the installed Alibaba Cloud CLI and its existing OAuth profiles.
 
 ## Tencent Cloud Workbench
 
-[Version 0.1.5](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/40a41f039f9091afeac8cf4f40075a8e9f505d5c/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.233.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
+[Version 0.1.6](https://github.com/heyzeyu/tencentcloud-codex-bridge/tree/0994d8c51e53d39e00313dc6f2cbcf62afc16076/plugins/tencentcloud-codex-bridge) was checked with `tccli 3.1.233.1`. It includes the official [Cloud API Skill](https://cloud.tencent.com/document/product/1278/131433) (ClawHub 1.0.3), one workbench skill and seven MCP tools. Routine calls go directly to TCCLI.
 
 Reuse a local TCCLI profile or run `tccli auth login --profile default` in your terminal. If TCCLI is missing, run `node scripts/setup.mjs --install` from the installed plugin directory. See the [plugin instructions](https://github.com/heyzeyu/tencentcloud-codex-bridge) for setup details.
 
